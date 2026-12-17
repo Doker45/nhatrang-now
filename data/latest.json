@@ -1,127 +1,127 @@
 {
  "fx": {
-  "fetchedAt": "2026-12-14T00:49:36.075Z",
-  "date": "2026-12-12",
-  "rubPerVnd": 0.0032229199999999998,
-  "rubPerUsd": 82.7937
+  "fetchedAt": "2026-12-17T01:46:13.531Z",
+  "date": "2026-12-17",
+  "rubPerVnd": 0.00325683,
+  "rubPerUsd": 83.7233
  },
  "weather": {
-  "fetchedAt": "2026-12-14T00:49:36.092Z",
+  "fetchedAt": "2026-12-17T01:46:13.546Z",
   "current": {
-   "time": "2026-12-14T07:00",
-   "temp": 25.7,
-   "feels": 25.7,
-   "humidity": 94.3,
-   "wind": 5.6,
-   "windDir": 326.7,
-   "symbol": "rainshowers_day"
+   "time": "2026-12-17T08:00",
+   "temp": 26.3,
+   "feels": 29.7,
+   "humidity": 85.5,
+   "wind": 7.2,
+   "windDir": 341.6,
+   "symbol": "lightrain"
   },
   "uv": {
-   "date": "2026-12-14",
-   "value": 8.9
+   "date": "2026-12-17",
+   "value": 8.4
   },
   "sun": {
-   "date": "2026-12-14",
-   "sunrise": "05:55",
-   "sunset": "17:20"
+   "date": "2026-12-17",
+   "sunrise": "05:56",
+   "sunset": "17:21"
   },
   "daily": [
    {
-    "date": "2026-12-14",
-    "symbol": "lightrain",
-    "tmax": 28.4,
-    "tmin": 25.2,
-    "rain": 5.500000000000001
-   },
-   {
-    "date": "2026-12-15",
-    "symbol": "lightrain",
-    "tmax": 28.5,
-    "tmin": 24.8,
-    "rain": 8.899999999999997
-   },
-   {
-    "date": "2026-12-16",
-    "symbol": "lightrainshowers_day",
-    "tmax": 29.8,
-    "tmin": 23.8,
-    "rain": 9
-   },
-   {
     "date": "2026-12-17",
-    "symbol": "lightrainshowers_day",
-    "tmax": 28.9,
-    "tmin": 24.2,
-    "rain": 3.7
+    "symbol": "lightrain",
+    "tmax": 28.2,
+    "tmin": 25,
+    "rain": 2.5999999999999996
    },
    {
     "date": "2026-12-18",
-    "symbol": "lightrainshowers_day",
-    "tmax": 29.4,
+    "symbol": "lightrain",
+    "tmax": 28.7,
     "tmin": 24,
-    "rain": 1.7000000000000002
+    "rain": 1.3000000000000003
    },
    {
     "date": "2026-12-19",
-    "symbol": "fair_day",
-    "tmax": 28.8,
-    "tmin": 24.5,
-    "rain": 2.2
+    "symbol": "partlycloudy_day",
+    "tmax": 28.9,
+    "tmin": 24.4,
+    "rain": 0.5
    },
    {
     "date": "2026-12-20",
     "symbol": "lightrainshowers_day",
-    "tmax": 29.2,
+    "tmax": 28.8,
+    "tmin": 24.2,
+    "rain": 6.8
+   },
+   {
+    "date": "2026-12-21",
+    "symbol": "lightrain",
+    "tmax": 27.3,
+    "tmin": 23.3,
+    "rain": 6
+   },
+   {
+    "date": "2026-12-22",
+    "symbol": "partlycloudy_day",
+    "tmax": 28.8,
     "tmin": 24.3,
-    "rain": 8
+    "rain": 0
+   },
+   {
+    "date": "2026-12-23",
+    "symbol": "partlycloudy_day",
+    "tmax": 29.3,
+    "tmin": 24.5,
+    "rain": 0.1
    }
   ]
  },
  "waves": {
-  "fetchedAt": "2026-12-12T02:25:07.971Z",
+  "fetchedAt": "2026-12-17T01:46:18.068Z",
   "current": {
-   "time": "2026-12-12T09:00",
-   "height": 1.3299999,
-   "period": 6.711409
+   "time": "2026-12-17T09:00",
+   "height": 1.77,
+   "period": 10.3092785
   },
   "daily": [
    {
-    "date": "2026-12-12",
-    "waveMax": 1.37
-   },
-   {
-    "date": "2026-12-13",
-    "waveMax": 1.49
-   },
-   {
-    "date": "2026-12-14",
-    "waveMax": 1.4599999
-   },
-   {
-    "date": "2026-12-15",
-    "waveMax": 1.4499999
-   },
-   {
-    "date": "2026-12-16",
-    "waveMax": 1.48
-   },
-   {
     "date": "2026-12-17",
-    "waveMax": 1.53
+    "waveMax": 1.77
    },
    {
     "date": "2026-12-18",
-    "waveMax": 1.48
+    "waveMax": 1.61
+   },
+   {
+    "date": "2026-12-19",
+    "waveMax": 1.5
+   },
+   {
+    "date": "2026-12-20",
+    "waveMax": 1.93
+   },
+   {
+    "date": "2026-12-21",
+    "waveMax": 3.03
+   },
+   {
+    "date": "2026-12-22",
+    "waveMax": 3.05
+   },
+   {
+    "date": "2026-12-23",
+    "waveMax": 2.62
    }
   ]
  },
  "sst": {
-  "fetchedAt": "2026-12-10T02:56:35.773Z",
-  "date": "2026-12-08",
-  "water": 27.765,
+  "fetchedAt": "2026-12-17T01:46:13.531Z",
+  "date": "2026-12-15",
+  "water": 28.314,
   "source": "MUR"
  },
- "builtAt": "2026-12-14T00:50:18.771Z",
+ "builtAt": "2026-12-17T01:46:18.068Z",
  "climate": {
   "fetchedAt": "2026-11-15T17:02:05.978Z",
   "station": "48877099999",
