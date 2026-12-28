@@ -1,127 +1,127 @@
 {
  "fx": {
-  "fetchedAt": "2026-12-26T01:06:54.099Z",
+  "fetchedAt": "2026-12-28T01:00:00.334Z",
   "date": "2026-12-26",
   "rubPerVnd": 0.0031868,
   "rubPerUsd": 81.904
  },
  "weather": {
-  "fetchedAt": "2026-12-26T01:06:54.200Z",
+  "fetchedAt": "2026-12-28T01:00:00.217Z",
   "current": {
-   "time": "2026-12-26T08:00",
-   "temp": 25.8,
-   "feels": 25.8,
-   "humidity": 79.1,
-   "wind": 12.2,
-   "windDir": 356.3,
-   "symbol": "cloudy"
+   "time": "2026-12-28T08:00",
+   "temp": 22.6,
+   "feels": 22.6,
+   "humidity": 67.3,
+   "wind": 8.8,
+   "windDir": 312.9,
+   "symbol": "partlycloudy_day"
   },
   "uv": {
-   "date": "2026-12-26",
-   "value": 8.5
+   "date": "2026-12-28",
+   "value": 8.8
   },
   "sun": {
-   "date": "2026-12-26",
-   "sunrise": "06:01",
-   "sunset": "17:25"
+   "date": "2026-12-28",
+   "sunrise": "06:02",
+   "sunset": "17:27"
   },
   "daily": [
    {
-    "date": "2026-12-26",
-    "symbol": "lightrainshowers_day",
-    "tmax": 27,
-    "tmin": 24,
-    "rain": 1.2999999999999998
-   },
-   {
-    "date": "2026-12-27",
-    "symbol": "partlycloudy_day",
-    "tmax": 26.3,
-    "tmin": 23,
-    "rain": 0
-   },
-   {
     "date": "2026-12-28",
-    "symbol": "cloudy",
-    "tmax": 27,
-    "tmin": 22.1,
+    "symbol": "partlycloudy_day",
+    "tmax": 26.4,
+    "tmin": 21.2,
     "rain": 0
    },
    {
     "date": "2026-12-29",
     "symbol": "cloudy",
-    "tmax": 28.4,
-    "tmin": 22.4,
-    "rain": 0.4
+    "tmax": 27.7,
+    "tmin": 21.6,
+    "rain": 0
    },
    {
     "date": "2026-12-30",
-    "symbol": "clearsky_day",
-    "tmax": 28.4,
-    "tmin": 23.5,
-    "rain": 0.1
+    "symbol": "partlycloudy_day",
+    "tmax": 27.4,
+    "tmin": 23.9,
+    "rain": 0
    },
    {
     "date": "2026-12-31",
-    "symbol": "clearsky_day",
+    "symbol": "fair_day",
     "tmax": 28.2,
-    "tmin": 23.4,
+    "tmin": 22.7,
     "rain": 0
    },
    {
     "date": "2027-01-01",
     "symbol": "lightrainshowers_day",
+    "tmax": 28.5,
+    "tmin": 22.4,
+    "rain": 2.4
+   },
+   {
+    "date": "2027-01-02",
+    "symbol": "partlycloudy_day",
+    "tmax": 28.3,
+    "tmin": 23.8,
+    "rain": 4.8
+   },
+   {
+    "date": "2027-01-03",
+    "symbol": "fair_day",
     "tmax": 28.4,
-    "tmin": 23.3,
-    "rain": 8.2
+    "tmin": 23.7,
+    "rain": 2.1999999999999997
    }
   ]
  },
  "waves": {
-  "fetchedAt": "2026-12-26T01:06:54.668Z",
+  "fetchedAt": "2026-12-28T01:00:01.258Z",
   "current": {
-   "time": "2026-12-26T08:00",
-   "height": 2.6599998,
-   "period": 7.2992697
+   "time": "2026-12-28T08:00",
+   "height": 3.3899999,
+   "period": 11.494252
   },
   "daily": [
    {
-    "date": "2026-12-26",
-    "waveMax": 3.6299999
-   },
-   {
-    "date": "2026-12-27",
-    "waveMax": 4.0099998
-   },
-   {
     "date": "2026-12-28",
-    "waveMax": 3.83
+    "waveMax": 3.6
    },
    {
     "date": "2026-12-29",
-    "waveMax": 2.57
+    "waveMax": 2.54
    },
    {
     "date": "2026-12-30",
-    "waveMax": 1.73
+    "waveMax": 1.8299999
    },
    {
     "date": "2026-12-31",
-    "waveMax": 1.26
+    "waveMax": 1.1
    },
    {
     "date": "2027-01-01",
-    "waveMax": 1.3
+    "waveMax": 1.04
+   },
+   {
+    "date": "2027-01-02",
+    "waveMax": 1.3199999
+   },
+   {
+    "date": "2027-01-03",
+    "waveMax": 2
    }
   ]
  },
  "sst": {
-  "fetchedAt": "2026-12-25T01:16:51.244Z",
-  "date": "2026-12-23",
-  "water": 27.141,
+  "fetchedAt": "2026-12-28T01:00:00.380Z",
+  "date": "2026-12-26",
+  "water": 26.729,
   "source": "MUR"
  },
- "builtAt": "2026-12-26T01:07:10.819Z",
+ "builtAt": "2026-12-28T01:00:01.259Z",
  "climate": {
   "fetchedAt": "2026-11-15T17:02:05.978Z",
   "station": "48877099999",
